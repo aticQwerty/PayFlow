@@ -1,0 +1,10 @@
+order_ref;email;full_name;phone;card_mask;payment_system;exp_month;exp_year;amount;status;description
+IMP-000101;olena.kovalchuk@ukr.net;Олена Ковальчук;+380671234501;4149 49** **** 1203;Visa;7;2028;1249,00;paid;Дитячий конструктор
+IMP-000102;andrii.melnyk@gmail.com;Андрій Мельник;+380931112233;5168 75** **** 8841;Mastercard;11;2027;389,50;paid;Набір фломастерів
+IMP-000103;iryna.bondar@i.ua;Ірина Бондар;;4441 11** **** 0057;Visa;3;2029;2799,99;declined;Дитячий самокат
+IMP-000104;olena.kovalchuk@ukr.net;Олена Ковальчук;+380671234501;4149 49** **** 1203;Visa;7;2028;560,00;processing;Пазл 500 елементів
+IMP-000105;taras.hnatyuk@gmail.com;Тарас Гнатюк;+380503334455;5375 41** **** 7730;Mastercard;5;2030;1899,00;paid;Настільна гра
+IMP-000106;bad-email;Сергій Петрук;;4441 11** **** 9911;Visa;2;2028;450,00;paid;Лялька
+IMP-000107;nadia.savchuk@ukr.net;Надія Савчук;;4731 21** **** 4410;Visa;13;2028;720,00;paid;Розмальовка
+IMP-000108;oleh.lysenko@gmail.com;Олег Лисенко;;5457 08** **** 2208;Mastercard;9;2027;-150,00;paid;Повернення помилкою
+IMP-000101;roman.zinchenko@gmail.com;Роман Зінченко;;4149 49** **** 6634;Visa;1;2029;999,00;paid;Дублікат номера замовлення

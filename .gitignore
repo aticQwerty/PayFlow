@@ -1,0 +1,18 @@
+# секрети і локальні налаштування
+backend/.env
+
+# залежності і збірка
+frontend/node_modules/
+frontend/dist/
+.venv/
+venv/
+
+# службові файли Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# локальні файли для звіту
+info.txt
+*.dump
+payflow.sql
